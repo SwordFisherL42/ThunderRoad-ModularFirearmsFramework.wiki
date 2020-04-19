@@ -1,0 +1,21 @@
+# Modular Revolver Configuration Guide
+This page will outline the basic requirements needed on your item prefab in order to have it correctly work with the "ModularFirearms.dll" plugin.
+
+## Required Components: `MuzzlePoint` GameObject + Animation Controller on `Mesh`
+![Required Gameobject Components](https://i.imgur.com/GWK40SB.png)
+
+### 1) `MuzzlePoint`
+This is transform which will sets the reference position/rotation for bullets being fired from the weapon. Normally, you would want this object placed in front of the gun barrel, with the Z-axis (blue arrow) facing forwards.
+
+Additionally, you can have a `MuzzleFlash` particle system object as a child on this transform. This particle system will be played when the bullet is fired. 
+
+![Muzzle Point Setup](https://i.imgur.com/5nc3TmJ.png)
+
+### 2) Animation Controller on `Mesh`
+You will need to setup the animation controller on your prefab to align with the following animation state-flow. Create enough `idle_` and `fire_` animations for each bullet in your chamber. In this example, we are using S&W500 which has five bullets.
+
+![Animation Controller Setup](https://i.imgur.com/tXAnABh.png)
+
+## Required Custom References
+You will need at minimum the following Custom Reference on the item definition. They do not need to be named exactly the same, but if you change these names you need to reference the correct strings in your item JSON.
+![Required Custom References on Item Definition](https://i.imgur.com/PLnrF9q.png)
