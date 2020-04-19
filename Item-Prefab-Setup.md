@@ -1,5 +1,9 @@
 # Modular Revolver Configuration Guide
-This page will outline the basic requirements needed on your item prefab in order to have it correctly work with the "ModularFirearms.dll" plugin.
+This page will outline the basic requirements needed on your item prefab in order to have it correctly work with the "ModularFirearms.dll" plugin. 
+
+#### Download the example prefab here:
+[__ModularRevolverExample Unity Package__](https://drive.google.com/file/d/1cTooU-dMMJfvqJaVDqNN9o-YF486eyfw/view) (you will need to import this package into `BasAssetsCreator`)
+
 
 ## Required Components: `MuzzlePoint` GameObject + Animation Controller on `Mesh`
 ![Required Gameobject Components](https://i.imgur.com/GWK40SB.png)
@@ -16,6 +20,12 @@ You will need to setup the animation controller on your prefab to align with the
 
 ![Animation Controller Setup](https://i.imgur.com/tXAnABh.png)
 
+You can define different names for your animations, you just need to make sure that you update those references in the item JSON.
+
+### 3) HolderDefinition on your "Chamber" `Mesh` object
+Lastly (and most importantly) you will need to setup a holder definition on the mesh component which you want to have your bullets inserted into. You will most likely have a different transform for each holder slot. If you want a guide on this process, see [Alesha's Guide on Quivers/Sheaths ](https://docs.google.com/document/d/1iR27yZ8JTtZ83Rw7C0x-cPZiatvmCNvZMVjt9Fl-YL0)
+![Holder Definition for Chamber Bullets](https://i.imgur.com/uwI2rVW.png)
+
 ## Required Custom References
-You will need at minimum the following Custom Reference on the item definition. They do not need to be named exactly the same, but if you change these names you need to reference the correct strings in your item JSON.
+You will need at minimum the following Custom References on the item definition. They do not need to be named exactly the same, but if you change these names you need to reference the correct strings in your item JSON.
 ![Required Custom References on Item Definition](https://i.imgur.com/PLnrF9q.png)
