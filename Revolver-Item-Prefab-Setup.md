@@ -1,15 +1,17 @@
 # Modular Revolver Configuration Guide
-This page will outline the basic requirements needed on your item prefab in order to have it correctly work with the "ModularFirearms.dll" plugin. 
+This page will outline the basic setup and requirements for an item prefab to integrate with the `ModularFirearms.dll` plugin, specifically the `ItemFirearmRevolver` class. 
 
-#### Download the example prefab here:
-[__ModularRevolverExample Unity Package__](https://drive.google.com/file/d/1cTooU-dMMJfvqJaVDqNN9o-YF486eyfw/view) (you will need to import this package into `BasAssetsCreator`)
+### Example Prefab Download:
+[__ModularRevolverExample Unity Package__](https://drive.google.com/file/d/1cTooU-dMMJfvqJaVDqNN9o-YF486eyfw/view)
+
+You will need to import this package into `BasAssetsCreator`. 
 
 
 ## Required Components: `MuzzlePoint` GameObject + Animation Controller on `Mesh`
 ![Required Gameobject Components](https://i.imgur.com/GWK40SB.png)
 
 ### 1) `MuzzlePoint`
-This is transform which will sets the reference position/rotation for bullets being fired from the weapon. Normally, you would want this object placed in front of the gun barrel, with the Z-axis (blue arrow) facing forwards.
+This is a transform which will set the reference position/rotation for bullets being fired from the weapon. Normally, you would want this object placed in front of the gun barrel, with the Z-axis (blue arrow) facing forwards.
 
 Additionally, you can have a `MuzzleFlash` particle system object as a child on this transform. This particle system will be played when the bullet is fired. 
 
@@ -27,5 +29,5 @@ Lastly (and most importantly) you will need to setup a holder definition on the 
 ![Holder Definition for Chamber Bullets](https://i.imgur.com/uwI2rVW.png)
 
 ## Required Custom References
-You will need at minimum the following Custom References on the item definition. They do not need to be named exactly the same, but if you change these names you need to reference the correct strings in your item JSON.
+You will need the following Custom References on the item definition. Some are optional  (like MuzzleFlash), but nice to have. They do not need to be named exactly the same, but if you change these names you need to reference the correct strings in your item JSON.
 ![Required Custom References on Item Definition](https://i.imgur.com/PLnrF9q.png)
