@@ -2,8 +2,7 @@
 This page will outline the basic setup and requirements for an item prefab to integrate with the `ModularFirearms.dll` plugin, specifically the `ItemFirearmRevolver` class. 
 
 [__Example Prefab Download__](https://drive.google.com/file/d/1fk33gRnrz08_HNCXdctI6hRc7cnAnWH2/view?usp=sharing)
-
-You will need to import this package into `BasAssetsCreator`. 
+(Note: If you want to try this example file, you need to use the `BasAssetsCreator` SDK from Kospy)
 
 
 ## Required Components: `MuzzlePoint` GameObject + Animation Controller on `Mesh`
