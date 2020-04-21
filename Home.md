@@ -17,4 +17,4 @@ You can download the latest compiled version of the plugin [here](https://github
 
 For any inquires, feel free to ping me on Discord @SwordFisherL42#7707
 
-I am usually active/available in the [Blade&Sorcery Official Discord modding channel](https://discordapp.com/channels/327809947272478720/517071117446283278)
+I am usually active/available in the [Blade&Sorcery Official Discord](https://discordapp.com/invite/bladeandsorcery)
