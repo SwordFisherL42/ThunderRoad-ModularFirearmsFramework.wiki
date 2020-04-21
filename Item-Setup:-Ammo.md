@@ -7,7 +7,8 @@ You will need the following components on the object:
  - A handle for the player to interact with the object
  - Custom References on item definition for both objects
 
-[Example Prefab Download](https://drive.google.com/file/d/1_aeBrcCy8tD99mZTU3Czf-BsXPGNjalO/view?usp=sharing)
+[__Example Prefab Download__](https://drive.google.com/file/d/1_aeBrcCy8tD99mZTU3Czf-BsXPGNjalO/view?usp=sharing)
+(Note: If you want to try this example file, you need to use the `BasAssetsCreator` SDK from Kospy)
 
 Item hierarchy:
 
